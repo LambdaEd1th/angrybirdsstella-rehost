@@ -1,5 +1,9 @@
 # Stella Rehost
 
+> [!IMPORTANT]
+> **Stella Rehost is archived and no longer maintained.** Development has moved to
+> [angrybirds-fusionengine-launcher](https://github.com/LambdaEd1th/angrybirds-fusionengine-launcher).
+
 An independent, cross-platform Rust rehost of the offline Angry Birds Stella
 1.1.6 client. The original iOS executable is treated as a behavioral
 specification and the locally supplied app bundle remains the asset source.
